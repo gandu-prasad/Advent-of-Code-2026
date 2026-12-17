@@ -77,7 +77,6 @@ int main()
 		printf("%d occurs %d time(s)\n", list[i].numbers, list[i].count);
 
 	}
-	
-	free(arr);
+
 	return 0;
 }	
